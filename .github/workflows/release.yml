@@ -3,7 +3,7 @@ name: Build and publish installers
 on:
   push:
     tags:
-      - v1.0.1
+      - v1.0.1*
   workflow_dispatch:
 
 permissions:
@@ -26,10 +26,13 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force -Path release-files | Out-Null
           Copy-Item 'dist\installers\windows\EthiopianCalendar3-1.0.1.exe' 'release-files\EthiopianCalendar3-1.0.1.exe'
+          Copy-Item 'build\jpackage-input\EthiopianCalendar3.jar' 'release-files\EthiopianCalendar3-1.0.1.jar'
       - uses: actions/upload-artifact@v4
         with:
           name: windows-installer
-          path: release-files/EthiopianCalendar3-1.0.1.exe
+          path: |
+            release-files/EthiopianCalendar3-1.0.1.exe
+            release-files/EthiopianCalendar3-1.0.1.jar
 
   linux:
     runs-on: ubuntu-latest
@@ -62,6 +65,7 @@ jobs:
       - linux
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
         with:
           name: windows-installer

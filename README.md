@@ -23,16 +23,11 @@ The generated installers include a Java runtime, so end users do not need to ins
 After the GitHub release workflow completes, download the latest packages:
 
 - [Windows installer (.exe)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar3-1.0.1.exe)
+- [Java application (.jar)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar3-1.0.1.jar) — requires Java 17 or newer.
 - [Ubuntu/Debian package (.deb)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar3-1.0.1.deb)
 - [All release files and notes](https://github.com/solomonts-git/ethiopian-calender/releases/latest)
 
-These links become available after the source is pushed to GitHub and the `v1.0.1` release workflow succeeds.
-To publish, push the project and its workflow to GitHub, then push the release tag:
-
-```shell
-git push origin main
-git push origin v1.0.1
-```
+The release workflow builds and publishes these assets when a matching `v1.0.1` release tag is pushed. The direct links work after that workflow completes successfully.
 
 ## Build and run from source
 
