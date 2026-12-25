@@ -96,6 +96,14 @@ public class TabbedPanel extends JPanel {
 
     }
 
+    int getSelectedTabIndex() {
+        return tabbedPane.getSelectedIndex();
+    }
+
+    void setSelectedTabIndex(int index) {
+        tabbedPane.setSelectedIndex(index);
+    }
+
     private JPanel createSinglePane(String firstLabel, JPanel firstView, String secondLabel, JPanel secondView) {
         JPanel pane = new JPanel(new BorderLayout(0, 8));
         JPanel modeBar = new JPanel(new FlowLayout(FlowLayout.CENTER, 6, 6));

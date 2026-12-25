@@ -242,10 +242,9 @@ public class CenterPanel extends JPanel {
         }
         AppLanguage.setSelected(language);
         Window window = SwingUtilities.getWindowAncestor(CenterPanel.this);
-        if (window != null) {
-            window.dispose();
+        if (window instanceof ECalMainFrame) {
+            ((ECalMainFrame) window).refreshLanguage();
         }
-        SwingUtilities.invokeLater(ECalMainFrame::new);
     }
 
 }

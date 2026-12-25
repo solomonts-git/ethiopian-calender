@@ -16,6 +16,7 @@ import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 import javax.swing.ImageIcon;
 import javax.swing.JFrame;
+import javax.swing.JPanel;
 
 /**
  *
@@ -30,7 +31,35 @@ public class ECalMainFrame extends JFrame {
     int x, y;
 
     public ECalMainFrame() {
-        setLayout(new GridBagLayout());
+        setPreferredSize(new Dimension(815, 620));
+        setMinimumSize(new Dimension(815, 610));
+
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setUndecorated(true);
+        java.net.URL appIcon = getClass().getResource("images/EthioCalendar.png");
+        if (appIcon != null) {
+            setIconImage(new ImageIcon(appIcon).getImage());
+        }
+        setContentPane(createContent());
+        addWindowStateListener(event -> titlePanel.updateMaximizeButton(
+            (event.getNewState() & Frame.MAXIMIZED_BOTH) == Frame.MAXIMIZED_BOTH));
+        CalendarTheme.apply(this);
+        setVisible(true);
+        setLocationRelativeTo(null);
+    }
+
+    void refreshLanguage() {
+        int selectedTab = tabbedPanel.getSelectedTabIndex();
+        JPanel content = createContent();
+        tabbedPanel.setSelectedTabIndex(selectedTab);
+        setContentPane(content);
+        CalendarTheme.apply(this);
+        revalidate();
+        repaint();
+    }
+
+    private JPanel createContent() {
+        JPanel content = new JPanel(new GridBagLayout());
 
         titlePanel = new TitlePanel();
         centerPanel = new CenterPanel();
@@ -49,7 +78,7 @@ public class ECalMainFrame extends JFrame {
         // gbc.insets = new Insets(0, 0, 0, 0);
         titlePanel.putClientProperty("calendar.header", Boolean.TRUE);
         titlePanel.setPreferredSize(new Dimension(800, 30));
-        add(titlePanel, gbc);
+        content.add(titlePanel, gbc);
 
         // ROW 2 FOR LABELS 
         gbc.gridx = 0;
@@ -58,7 +87,7 @@ public class ECalMainFrame extends JFrame {
         gbc.weighty = 0;
         gbc.fill = GridBagConstraints.BOTH;
         centerPanel.setPreferredSize(new Dimension(800, 76));
-        add(centerPanel, gbc);
+        content.add(centerPanel, gbc);
 
         // ROW 3  FOR TABBED PANE
         gbc.gridx = 0;
@@ -67,22 +96,7 @@ public class ECalMainFrame extends JFrame {
         gbc.weighty = 1;
         gbc.fill = GridBagConstraints.BOTH;
         gbc.insets = new Insets(0, 0, 0, 0);
-        add(tabbedPanel, gbc);
-
-        setPreferredSize(new Dimension(815, 620));
-        setMinimumSize(new Dimension(815, 610));
-
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-        setUndecorated(true);
-        java.net.URL appIcon = getClass().getResource("images/EthioCalendar.png");
-        if (appIcon != null) {
-            setIconImage(new ImageIcon(appIcon).getImage());
-        }
-        addWindowStateListener(event -> titlePanel.updateMaximizeButton(
-            (event.getNewState() & Frame.MAXIMIZED_BOTH) == Frame.MAXIMIZED_BOTH));
-        CalendarTheme.apply(this);
-        setVisible(true);
-        setLocationRelativeTo(null);
+        content.add(tabbedPanel, gbc);
 
         titlePanel.addMouseMotionListener(new MouseAdapter() {
 
@@ -100,6 +114,7 @@ public class ECalMainFrame extends JFrame {
             }
 
         });
+        return content;
     }
 
 }
