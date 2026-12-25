@@ -1,0 +1,42 @@
+﻿ETHIOPIAN CALENDAR - INSTALLATION AND THIRD-PARTY IMAGE AGREEMENT
+
+Please read this notice before installing Ethiopian Calendar. By selecting "I accept" in the installer, you agree to follow the terms below for the included third-party photographs.
+
+APPLICATION
+
+The application and its original assets remain under their respective owners' terms. This notice does not place the application code or unrelated assets under a Creative Commons license.
+
+THIRD-PARTY PHOTOGRAPHS
+
+The following Wikimedia Commons photographs are included. Each image has been resized and center-cropped for display. The credited author and original license are listed here:
+
+- Landscape in Gheralta Massif 01 - Bernard Gagnon - CC BY-SA 3.0
+	https://commons.wikimedia.org/wiki/File:Landscape_in_Gheralta_Massif_01.jpg
+- The Falls of the Blue Nile - A. Davey - CC BY 2.0
+	https://commons.wikimedia.org/wiki/File:The_Falls_of_the_Blue_Nile_(2210451283).jpg
+- Sanetti Plateau - Rod Waddington - CC BY-SA 2.0
+	https://commons.wikimedia.org/wiki/File:Sanetti_Plateau,_Ethiopia_(10668417294).jpg
+- Rural Panorama outside Korem - Adam Jones - CC BY-SA 2.0
+	https://commons.wikimedia.org/wiki/File:Rural_Panorama_outside_Korem_-_Ethiopia_(8723375360).jpg
+- Landscape Near Axum - A. Davey - CC BY 2.0
+	https://commons.wikimedia.org/wiki/File:Landscape_Near_Axum,_Ethiopia_(2832717607).jpg
+- Lalibela-Paysage - Ji-Elle - CC BY-SA 3.0
+	https://commons.wikimedia.org/wiki/File:Lalibela-Paysage_(1).jpg
+- Bale Mountain - Bair175 - CC BY-SA 3.0
+	https://commons.wikimedia.org/wiki/File:Bale_Mountain,_Ethiopia.jpg
+- Tigray Escarpment - Rod Waddington - CC BY-SA 2.0
+	https://commons.wikimedia.org/wiki/File:Tigray_Escarpment,_Ethiopia_(9798417064).jpg
+- Landscape near Bishoftu - Mjr74 - CC BY 4.0
+	https://commons.wikimedia.org/wiki/File:Landscape_near_Bishoftu,_September_2022.jpg
+- Konso village - JosepMGracia - CC BY-SA 4.0
+	https://commons.wikimedia.org/wiki/File:Konso_village_in_the_Cultural_Landscape_of_Konso.jpg
+
+CC BY ATTRIBUTION
+
+For CC BY images, you may share and adapt the image provided that you credit the author, link to the license, and indicate that changes were made. The resizing and cropping in this application are changes.
+
+CC BY-SA ATTRIBUTION AND SHARE-ALIKE
+
+For CC BY-SA images, the same attribution requirements apply. If you share an adapted image, you must use the same or a compatible license and retain the applicable notices. The license version for each image is listed above.
+
+The three legacy project photographs (dejen.jpg, denkel.jpg, and photo.jpg) were present in the project without author or license metadata. This agreement does not claim that those files are CC BY-SA; their use remains subject to the rights applicable to those works.
