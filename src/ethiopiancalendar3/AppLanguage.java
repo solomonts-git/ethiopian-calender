@@ -27,6 +27,12 @@ final class AppLanguage {
     private static final Preferences PREFERENCES = Preferences.userNodeForPackage(AppLanguage.class);
     private static final Map<String, String[]> TEXT = new HashMap<>();
     private static Language selected = loadLanguage();
+    private static final String ENGLISH_HELP_TEXT =
+            "CALENDAR\nUse ‹ and › to move between months and « and » to move between years. Monthly holidays appear beside the calendar.\n\n"
+                    + "DATE CONVERTER\nChoose a conversion direction, select or enter the month, day, and year, then press Convert.\n\n"
+                    + "HOLIDAYS AND FASTS\nChoose This year for the current Ethiopian year. Choose Choose year to enter another year. Islamic observance dates are approximate.\n\n"
+                    + "TASKS\nSelect Add or double-click blank list space. Enter a name, details, Ethiopian start/end dates, end time, and status. Select a task and choose Edit or Delete; double-click a task to edit it. Export saves a UTF-8 CSV and can filter by date range. Deadline reminders apply to In progress tasks. Tasks are kept for this app session only.\n\n"
+                    + "SETTINGS\nUse the gear menu to choose a color scheme or language. The title-bar buttons minimize, maximize/restore, and close the app.";
 
     static {
         add("የኢትዮጵያ ቀን መቁጠሪያ", "Ethiopian Calendar", "Kaalaandarii Itoophiyaa", "መቁጸሪ ዕለታት ኢትዮጵያ", "Jadwalka Itoobiya");
@@ -234,12 +240,9 @@ final class AppLanguage {
 
     static String helpText() {
         switch (selected) {
+            case AMHARIC:
             case ENGLISH:
-                return "CALENDAR\nUse ‹ and › to move between months and « and » to move between years. Monthly holidays appear beside the calendar.\n\n"
-                        + "DATE CONVERTER\nChoose a conversion direction, select or enter the month, day, and year, then press Convert.\n\n"
-                        + "HOLIDAYS AND FASTS\nChoose This year for the current Ethiopian year. Choose Choose year to enter another year. Islamic observance dates are approximate.\n\n"
-                        + "TASKS\nSelect Add or double-click blank list space. Enter a name, details, Ethiopian start/end dates, end time, and status. Select a task and choose Edit or Delete; double-click a task to edit it. Export saves a UTF-8 CSV and can filter by date range. Deadline reminders apply to In progress tasks. Tasks are kept for this app session only.\n\n"
-                        + "SETTINGS\nUse the gear menu to choose a color scheme or language. The title-bar buttons minimize, maximize/restore, and close the app.";
+                return ENGLISH_HELP_TEXT;
             case AFAAN_OROMO:
                 return "KALENDAARII\n‹ fi › fayyadamuun ji'a, « fi » fayyadamuun bara jijjiiri. Ayyaanonni ji'aa kalendaarii bira jiru.\n\n"
                         + "JIJJIIرRA GUYYAA\nKallattii jijjiirraa filadhu; ji'a, guyyaa fi bara galchi; achiis Convert tuqi.\n\n"

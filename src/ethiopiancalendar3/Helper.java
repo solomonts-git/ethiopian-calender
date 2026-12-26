@@ -14,11 +14,11 @@ public class Helper extends JFrame {
     private static final Font HELP_FONT = new Font("Nyala", Font.PLAIN, 16);
 
     public Helper() {
-        super(AppLanguage.text("የአጠቃቀም እርዳታ"));
+        super(AppLanguage.text("Help"));
         setLayout(new BorderLayout(0, 10));
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
 
-        JLabel title = new JLabel(AppLanguage.text("የኢትዮጵያ ቀን መቁጠሪያ"), JLabel.CENTER);
+        JLabel title = new JLabel("Ethiopian Calendar", JLabel.CENTER);
         title.setFont(HELP_FONT.deriveFont(Font.BOLD, 22));
         title.setBorder(BorderFactory.createEmptyBorder(14, 12, 4, 12));
 

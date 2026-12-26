@@ -7,9 +7,22 @@
 <!-- the Compile on Save feature is turned off for the project. -->
 <!-- You can turn off the Compile on Save (or Deploy on Save) setting -->
 <!-- in the project's Project Properties dialog box.-->
-<project name="EthiopianCalendar3" default="default" basedir=".">
-    <description>Builds, tests, and runs the project EthiopianCalendar3.</description>
+<project name="EthiopianCalendar" default="default" basedir=".">
+    <description>Builds, tests, and runs the Ethiopian Calendar project.</description>
     <import file="nbproject/build-impl.xml"/>
+    <target name="-post-compile">
+        <copy todir="${build.classes.dir}/ethiopiancalendar3/images">
+            <fileset dir="${basedir}/images">
+                <include name="Afar.jpg"/>
+                <include name="abay.jpg"/>
+                <include name="addis.jpg"/>
+                <include name="aksum.jpg"/>
+                <include name="lalibela.jpg"/>
+                <include name="nightaddis.jpg"/>
+                <include name="tana.jpg"/>
+            </fileset>
+        </copy>
+    </target>
     <!--
 
     There exist several targets which are by default empty and which can be 
@@ -58,7 +71,7 @@
 
     An example of overriding the target for project execution could look like this:
 
-        <target name="run" depends="EthiopianCalendar3-impl.jar">
+        <target name="run" depends="EthiopianCalendar-impl.jar">
             <exec dir="bin" executable="launcher.exe">
                 <arg file="${dist.jar}"/>
             </exec>

@@ -22,9 +22,9 @@ The generated installers include a Java runtime, so end users do not need to ins
 
 After the GitHub release workflow completes, download the latest packages:
 
-- [Windows installer (.exe)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar3-1.0.1.exe)
-- [Java application (.jar)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar3-1.0.1.jar) — requires Java 17 or newer.
-- [Ubuntu/Debian package (.deb)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar3-1.0.1.deb)
+- [Windows installer (.exe)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar-1.0.1.exe)
+- [Java application (.jar)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar-1.0.1.jar) — requires Java 17 or newer.
+- [Ubuntu/Debian package (.deb)](https://github.com/solomonts-git/ethiopian-calender/releases/latest/download/EthiopianCalendar-1.0.1.deb)
 - [All release files and notes](https://github.com/solomonts-git/ethiopian-calender/releases/latest)
 
 The release workflow builds and publishes these assets when a matching `v1.0.1` release tag is pushed. The direct links work after that workflow completes successfully.
@@ -47,7 +47,7 @@ The release workflow builds and publishes these assets when a matching `v1.0.1` 
 3. Run the application:
 
    ```shell
-   java -jar dist/EthiopianCalendar3.jar
+   java -jar dist/EthiopianCalendar.jar
    ```
 
 Alternatively, open the project in Apache NetBeans and use **Run Project**.

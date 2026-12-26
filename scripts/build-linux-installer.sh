@@ -40,21 +40,25 @@ CLASS_DIR="$ROOT_DIR/build/classes"
 INPUT_DIR="$ROOT_DIR/build/jpackage-input"
 OUTPUT_DIR="$ROOT_DIR/dist/installers/linux"
 IMAGE_DIR="$CLASS_DIR/ethiopiancalendar3/images"
+rm -rf "$CLASS_DIR"
 mkdir -p "$CLASS_DIR" "$IMAGE_DIR" "$INPUT_DIR" "$OUTPUT_DIR"
 
 mapfile -t SOURCES < <(find "$ROOT_DIR/src/ethiopiancalendar3" -maxdepth 1 -name '*.java' -print)
 "$JAVAC" --release 8 -encoding UTF-8 -d "$CLASS_DIR" "${SOURCES[@]}"
 cp -R "$ROOT_DIR/src/ethiopiancalendar3/images/." "$IMAGE_DIR/"
-"$JAR" --create --file "$INPUT_DIR/EthiopianCalendar3.jar" \
-    --main-class ethiopiancalendar3.EthiopianCalendar3 -C "$CLASS_DIR" .
+for photo in Afar.jpg abay.jpg addis.jpg aksum.jpg lalibela.jpg nightaddis.jpg tana.jpg; do
+    cp "$ROOT_DIR/images/$photo" "$IMAGE_DIR/"
+done
+"$JAR" --create --file "$INPUT_DIR/EthiopianCalendar.jar" \
+    --main-class ethiopiancalendar3.EthiopianCalendar -C "$CLASS_DIR" .
 
 "$JPACKAGE" --type "$PACKAGE_TYPE" --input "$INPUT_DIR" \
-    --name EthiopianCalendar3 --main-jar EthiopianCalendar3.jar \
-    --main-class ethiopiancalendar3.EthiopianCalendar3 --dest "$OUTPUT_DIR" \
+    --name EthiopianCalendar --main-jar EthiopianCalendar.jar \
+    --main-class ethiopiancalendar3.EthiopianCalendar --dest "$OUTPUT_DIR" \
     --app-version 1.0.1 --vendor 'Nabiyot Software' \
     --description 'Ethiopian Calendar' \
     --icon "$ROOT_DIR/src/ethiopiancalendar3/images/EthioCalendar.png" \
     --license-file "$ROOT_DIR/license.txt" --linux-shortcut \
-    --linux-package-name ethiopiancalendar3 --linux-app-category Office
+    --linux-package-name ethiopiancalendar --linux-app-category Office
 
 echo "Linux $PACKAGE_TYPE package created in $OUTPUT_DIR"

@@ -25,14 +25,14 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force -Path release-files | Out-Null
-          Copy-Item 'dist\installers\windows\EthiopianCalendar3-1.0.1.exe' 'release-files\EthiopianCalendar3-1.0.1.exe'
-          Copy-Item 'build\jpackage-input\EthiopianCalendar3.jar' 'release-files\EthiopianCalendar3-1.0.1.jar'
+          Copy-Item 'dist\installers\windows\EthiopianCalendar-1.0.1.exe' 'release-files\EthiopianCalendar-1.0.1.exe'
+          Copy-Item 'build\jpackage-input\EthiopianCalendar.jar' 'release-files\EthiopianCalendar-1.0.1.jar'
       - uses: actions/upload-artifact@v4
         with:
           name: windows-installer
           path: |
-            release-files/EthiopianCalendar3-1.0.1.exe
-            release-files/EthiopianCalendar3-1.0.1.jar
+            release-files/EthiopianCalendar-1.0.1.exe
+            release-files/EthiopianCalendar-1.0.1.jar
 
   linux:
     runs-on: ubuntu-latest
@@ -52,11 +52,11 @@ jobs:
           mkdir -p release-files
           package="$(find dist/installers/linux -maxdepth 1 -type f -name '*.deb' -print -quit)"
           test -n "$package"
-          cp "$package" release-files/EthiopianCalendar3-1.0.1.deb
+          cp "$package" release-files/EthiopianCalendar-1.0.1.deb
       - uses: actions/upload-artifact@v4
         with:
           name: linux-deb
-          path: release-files/EthiopianCalendar3-1.0.1.deb
+          path: release-files/EthiopianCalendar-1.0.1.deb
 
   release:
     if: startsWith(github.ref, 'refs/tags/')

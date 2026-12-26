@@ -12,7 +12,7 @@ import javax.swing.SwingUtilities;
  *
  * @author user
  */
-public class EthiopianCalendar3 {
+public class EthiopianCalendar {
 
     /**
      * @param args the command line arguments

@@ -31,12 +31,9 @@ import javax.swing.text.StyleConstants;
  */
 public class CalPanelTwo extends JPanel {
     private static final String[] ETHIOPIAN_PHOTOS = {
-        "images/dejen.jpg", "images/denkel.jpg", "images/photo.jpg",
-        "images/ethiopia_gheralta.jpg", "images/ethiopia_blue_nile.jpg",
-        "images/ethiopia_sanetti.jpg", "images/ethiopia_korem.jpg",
-        "images/ethiopia_axum.jpg", "images/ethiopia_lalibela.jpg",
-        "images/ethiopia_bale.jpg", "images/ethiopia_tigray.jpg",
-        "images/ethiopia_bishoftu.jpg", "images/ethiopia_konso.jpg"
+        "images/Afar.jpg", "images/abay.jpg", "images/addis.jpg",
+        "images/aksum.jpg", "images/lalibela.jpg", "images/nightaddis.jpg",
+        "images/tana.jpg"
     };
     private static final String LAUNCH_PHOTO = ETHIOPIAN_PHOTOS[
         ThreadLocalRandom.current().nextInt(ETHIOPIAN_PHOTOS.length)];
