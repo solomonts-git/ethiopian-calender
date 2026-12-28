@@ -1,6 +1,7 @@
 # Ethiopian Calendar
 
 A desktop Ethiopian calendar with Ethiopian/Gregorian date conversion, Christian and Islamic holidays, and a task list.
+<img width="816" height="609" alt="image" src="https://github.com/user-attachments/assets/2b33a9bd-9420-4ae6-b588-c673bd2cecb1" />
 
 ## Features
 
